@@ -1,0 +1,7 @@
+SpeechRecognition
+pyttsx3
+pyaudio
+pywin32
+wikipedia
+pyjokes
+comtypes
